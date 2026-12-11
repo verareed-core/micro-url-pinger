@@ -1,0 +1,13 @@
+# verareed-core local ignores (731baf)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+coverage.xml
+.mypy_cache/
+.ruff_cache/
+.coverage
